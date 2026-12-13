@@ -21,6 +21,7 @@ cloud-resume-challenge/
 │   ├── host.json
 │   └── tests/
 ├── infra/
+│   ├── main.bicep
 │   └── README.md
 ├── scripts/
 │   └── validate_frontend.py
