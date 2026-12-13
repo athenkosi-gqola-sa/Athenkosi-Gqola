@@ -38,4 +38,4 @@ The visitor endpoint is public by design for this learning project. CORS is a br
 
 ## Current status
 
-The backend source and automated tests are in the repository. Azure resource definitions and deployment are not yet complete or verified. This document does not claim that any Azure resources exist.
+A starter Bicep template is present in `main.bicep` for the two Storage accounts, Linux Consumption Function App, serverless Cosmos DB account, database and counter container. The template is not yet compiled or deployed. Region support, resource-name uniqueness, quotas, pricing and security settings must be checked before deployment. This document does not claim that any Azure resources exist.
