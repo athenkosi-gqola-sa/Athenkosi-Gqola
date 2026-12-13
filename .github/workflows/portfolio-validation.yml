@@ -21,6 +21,14 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Compile Azure Bicep template
+        uses: azure/CLI@v2
+        with:
+          azcliversion: latest
+          inlineScript: |
+            az bicep install
+            az bicep build --file cloud-resume-challenge/infra/main.bicep --stdout > /dev/null
+
       - name: Validate CV frontend references
         run: python cloud-resume-challenge/scripts/validate_frontend.py
 
