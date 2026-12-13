@@ -12,6 +12,7 @@ This project is the practical starting point for my Microsoft Azure Cloud Resume
 cloud-resume-challenge/
 ├── frontend/
 │   ├── index.html
+│   ├── 404.html
 │   ├── styles.css
 │   └── script.js
 ├── backend/
