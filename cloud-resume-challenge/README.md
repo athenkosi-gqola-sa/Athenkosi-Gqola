@@ -2,7 +2,7 @@
 
 **Owner:** Athenkosi Gqola  
 **Pathway:** Microsoft Azure  
-**Status:** Phase 1 — CV frontend foundation
+**Status:** Frontend foundation complete; backend prototype and automated checks added
 
 This project is the practical starting point for my Microsoft Azure Cloud Resume Challenge. The first stage is a responsive CV website. Later stages will add the cloud architecture and automation components, with each feature documented and tested before it is described as complete.
 
@@ -14,6 +14,16 @@ cloud-resume-challenge/
 │   ├── index.html
 │   ├── styles.css
 │   └── script.js
+├── backend/
+│   ├── function_app.py
+│   ├── counter_store.py
+│   ├── requirements.txt
+│   ├── host.json
+│   └── tests/
+├── infra/
+│   └── README.md
+├── scripts/
+│   └── validate_frontend.py
 └── README.md
 ```
 
@@ -31,6 +41,10 @@ cloud-resume-challenge/
 - CV sections for profile, experience, education, skills, projects and contact.
 - Small JavaScript enhancement for the current footer year.
 - Print stylesheet for a cleaner paper/PDF layout.
+- Python Azure Functions v2 visitor-counter API prototype using an atomic Cosmos DB increment.
+- Unit tests for counter creation, increments, concurrent first-time creation and unexpected storage errors.
+- A Python validation script for duplicate HTML IDs, broken page anchors and missing local assets.
+- GitHub Actions workflow to run frontend validation and backend unit tests on pushes and pull requests.
 
 ## Planned stages
 
@@ -42,6 +56,12 @@ cloud-resume-challenge/
 6. **Testing and documentation:** verify the application and record architecture, deployment steps and evidence.
 
 Planned stages are not yet implemented. No Azure deployment, API, database or automated deployment is claimed at this stage.
+
+## Run backend tests locally
+
+From the backend directory, create a virtual environment, install `requirements.txt`, and run `python -m unittest discover -s tests -v`. The unit tests use a fake container and do not require Azure credentials.
+
+For local Azure Functions execution, install Azure Functions Core Tools, copy `local.settings.sample.json` to `local.settings.json`, and set a valid Cosmos DB connection string in the local file. Never commit `local.settings.json` or real credentials.
 
 ## Accuracy and privacy
 
