@@ -20,7 +20,7 @@ def lambda_handler(event, context):
     request_context = event.get("requestContext", {})
     method = request_context.get("http", {}).get("method", "GET").upper()
     request_headers = {
-        key.lower(): value for key, value in event.get("headers", {}).items()
+        key.lower(): value for key, value in (event.get("headers") or {}).items()
     }
     origin = request_headers.get("origin", "")
     allowed_origin = os.getenv("ALLOWED_ORIGIN", "*").rstrip("/")
