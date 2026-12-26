@@ -137,7 +137,7 @@ Resources:
             Resource: !Sub "${WebsiteBucket.Arn}/*"
             Condition:
               StringEquals:
-                AWS:SourceArn: !GetAtt WebsiteDistribution.Arn
+                AWS:SourceArn: !Sub "arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${WebsiteDistribution}"
 
 Outputs:
   WebsiteUrl:
