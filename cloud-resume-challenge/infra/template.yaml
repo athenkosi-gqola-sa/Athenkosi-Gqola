@@ -19,10 +19,6 @@ Resources:
       KeySchema:
         - AttributeName: id
           KeyType: HASH
-      SSESpecification:
-        SSEEnabled: true
-      PointInTimeRecoverySpecification:
-        PointInTimeRecoveryEnabled: true
 
   VisitorApi:
     Type: AWS::Serverless::HttpApi
@@ -42,8 +38,12 @@ Resources:
           DDB_TABLE_NAME: !Ref VisitorTable
           ALLOWED_ORIGIN: !Ref AllowedOrigin
       Policies:
-        - DynamoDBCrudPolicy:
-            TableName: !Ref VisitorTable
+        - Version: "2012-10-17"
+          Statement:
+            - Effect: Allow
+              Action:
+                - dynamodb:UpdateItem
+              Resource: !GetAtt VisitorTable.Arn
       Events:
         VisitorCountGet:
           Type: HttpApi
