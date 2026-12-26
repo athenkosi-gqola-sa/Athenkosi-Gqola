@@ -95,7 +95,7 @@ Resources:
         Origins:
           - Id: PrivateS3Origin
             DomainName: !GetAtt WebsiteBucket.RegionalDomainName
-            OriginAccessControlId: !GetAtt WebsiteOriginAccessControl.Id
+            OriginAccessControlId: !Ref WebsiteOriginAccessControl
             S3OriginConfig:
               OriginAccessIdentity: ""
         DefaultCacheBehavior:
