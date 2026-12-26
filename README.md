@@ -1,9 +1,9 @@
 # Athenkosi Gqola
 
-**IT Support | IT Operations | Cloud Support | Microsoft Azure**  
+**IT Support | IT Operations | Cloud Support | AWS**  
 Computer Science Student — University of the People
 
-I am building a long-term career in IT, with a focus on IT Support, IT Operations and Microsoft Azure Cloud Computing. My professional background includes private security operations, data collection with Statistics South Africa, online administration and operational support.
+I am building a long-term career in IT, with a focus on IT Support, IT Operations and AWS Cloud Computing. My professional background includes private security operations, data collection with Statistics South Africa, online administration and operational support.
 
 I am developing technical capability through structured learning and practical portfolio projects. My experience in operational procedures, accurate record-keeping, information handling and reporting complements this technical direction and also supports entry-level opportunities in data administration and office support.
 
@@ -14,7 +14,7 @@ I am developing technical capability through structured learning and practical p
 - Windows and system administration
 - Networking fundamentals
 - IT Operations and technical documentation
-- Microsoft Azure and cloud computing
+- AWS cloud computing
 
 **Complementary employment capabilities**
 - Data collection, data capturing and data entry
@@ -73,7 +73,7 @@ The full credential register, including issuers and dates, is maintained in the 
 | Data Administration | [Excel Data Administration & Quality Control](excel-data-administration/) — synthetic 100-row workbook, validation, exception log, data dictionary and reporting |
 | Digital Administration | [Administration & Data Management hub](administration-data-management/) — records management, virtual assistant and office operations starter materials; practical walkthroughs pending |
 | Cybersecurity GRC | [Sample ISMS Risk Assessment](cybersecurity-grc/) — educational simulation using fictional data |
-| Microsoft Azure | [Azure Cloud Resume Challenge](cloud-resume-challenge/) — responsive CV frontend, Python Functions visitor-counter prototype, unit tests and repository validation workflow; Azure hosting and live database integration remain unprovisioned. |
+| AWS | [AWS Cloud Resume Challenge](cloud-resume-challenge/) — responsive CV frontend, Python AWS Lambda visitor-counter prototype, unit tests and repository validation workflow; AWS hosting and live database integration remain unprovisioned. |
 
 ## Evidence and integrity
 
@@ -88,9 +88,9 @@ The full credential register, including issuers and dates, is maintained in the 
 
 1. Complete practical IT Support and Windows troubleshooting exercises.
 2. Build and document networking fundamentals.
-3. Validate the visitor-counter backend locally, then complete Azure hosting and database integration when an approved, cost-controlled environment is available.
+3. Validate the visitor-counter backend locally, then complete AWS hosting and database integration when an approved, cost-controlled environment is available.
 4. Complete practical demonstrations for the administration and data-management projects.
-5. Continue Azure fundamentals before progressing to administration-level labs.
+5. Continue AWS fundamentals before progressing to administration-level labs.
 
 ## Career opportunities
 
